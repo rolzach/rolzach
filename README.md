@@ -55,7 +55,7 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
   
   <sub>
 <a href="https://github.com/pt-walk-of-fame">pt walk of fame's yi sang!</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/pt-of-awesomeness">pt of awesomeness' yi sang!</a>
+<a href="https://github.com/pt-of-awesomeness">pt of awesomeness' yi sang!</a> &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/PT-OF-CHRISTMAS">naughty list ok</a>
   </sub>
 
