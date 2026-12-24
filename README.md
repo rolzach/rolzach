@@ -57,7 +57,8 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
 <a href="https://github.com/pt-walk-of-fame">pt walk of fame's yi sang!</a> &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/pt-of-awesomeness">pt of awesomeness' yi sang!</a> &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/PT-OF-CHRISTMAS">naughty list ok</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/appreciation-pt">appreciation pt (tysm ellie:-3)</a>
+<a href="https://github.com/appreciation-pt">appreciation pt (tysm ellie:-3)</a> &nbsp;&nbsp;&nbsp;
+<a href="https://github.com/SPECTERS-PUPPETS">pt's hongsang and devesful w my chud</a>
   </sub>
 
 </details>
