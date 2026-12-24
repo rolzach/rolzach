@@ -86,7 +86,7 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
 
 <sub>**geo** (GAYEST one),ㅤ**dylan**,ㅤ**limon**,ㅤ**enchant**,ㅤ**ellie**,ㅤ**alex**ㅤ+ㅤ**vena** (random kid who keeps wanting our parents some1 KILL her) </sub>
 
-<img src="Captura de pantalla 2026-11-01 230829.png" width="350px">
+<img src="Captura_de_pantalla_2026-12-16_224544.png" width="350px"> <img src="image.png" width="200px"> 
 
 </details>
 
