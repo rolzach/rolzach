@@ -52,28 +52,29 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
 
 <details>
 <summary>pt stuff guuulp</summary>
-  
-  <sub>
-<a href="https://github.com/pt-walk-of-fame">pt walk of fame's yi sang!</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/pt-of-awesomeness">pt of awesomeness' yi sang!</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/PT-OF-CHRISTMAS">naughty list ok</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/appreciation-pt">appreciation pt (tysm ellie:-3)</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/SPECTERS-PUPPETS">pt's hongsang and devesful w</a> <a href="https://github.com/LCB67">my chud</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/pt-friendships">pt friendships (tysm again ellie^^)</a>
-  </sub>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <sub>
+        <a href="https://github.com/pt-walk-of-fame">pt walk of fame's yi sang!</a> ·
+        <a href="https://github.com/pt-of-awesomeness">pt of awesomeness' yi sang!</a> ·
+        <a href="https://github.com/PT-OF-CHRISTMAS">naughty list ok</a> ·
+        <a href="https://github.com/appreciation-pt">appreciation pt (tysm ellie:-3)</a><br>
+        <a href="https://github.com/SPECTERS-PUPPETS">pt's hongsang and devesful w</a>
+        <a href="https://github.com/LCB67">my chud</a> ·
+        <a href="https://github.com/pt-friendships">pt friendships (tysm again ellie^^)</a>
+      </sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 </details>
 
-</p>
-‎ 
 
 &nbsp;&nbsp;&nbsp;
-
-*deco my <a href="https://decomytree.io/t/xfqGLX?invite=xfqGLX">christmas tree</a>! :-)*
-
-&nbsp;
-
-
 
 ****i don't oftenly approach first, interact with people first or cuddle others****
 
