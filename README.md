@@ -53,7 +53,7 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
 <details>
 <summary>pt stuff guuulp</summary>
 
-<div align="center">
+<div align="right">
 <table>
   <tr>
     <td align="center">
