@@ -58,7 +58,8 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
 <a href="https://github.com/pt-of-awesomeness">pt of awesomeness' yi sang!</a> &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/PT-OF-CHRISTMAS">naughty list ok</a> &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/appreciation-pt">appreciation pt (tysm ellie:-3)</a> &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/SPECTERS-PUPPETS">pt's hongsang and devesful w my chud</a>
+<a href="https://github.com/SPECTERS-PUPPETS">pt's hongsang and devesful w</a> <a href="https://github.com/LCB67">my chud</a> &nbsp;&nbsp;&nbsp;
+<a href="https://github.com/pt-friendships">pt friendships (tysm again ellie^^)</a>
   </sub>
 
 </details>
