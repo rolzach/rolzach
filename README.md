@@ -90,6 +90,9 @@ ${{\color{#f6bba1}{\textsf{ my wings }}}}$ <img src="rose.gif" width="15px">
 
 <img src="Captura_de_pantalla_2026-12-16_224544.png" width="350px"> <img src="image.png" width="200px"> 
 
+<img src="Captura de pantalla 2026-12-30 145815.png" width="350px"> <img src="Captura de pantalla 2026-12-30 145655.png" width="350px">
+
+
 </details>
 
 &nbsp;&nbsp;&nbsp;
